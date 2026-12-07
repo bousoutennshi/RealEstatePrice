@@ -1,7 +1,7 @@
 {
   "property_name": "ブランズタワー豊洲",
-  "last_updated": "2026-12-06T03:03:11.050980+00:00",
-  "total_listings": 109,
+  "last_updated": "2026-12-07T03:05:40.042100+00:00",
+  "total_listings": 106,
   "listings": [
     {
       "source": "SUUMO",
@@ -28,7 +28,7 @@
       "management_fee": 17300,
       "repair_reserve": 4500,
       "direction": "北東",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "1LDK"
     },
     {
@@ -42,14 +42,14 @@
       "management_fee": 17300,
       "repair_reserve": 4500,
       "direction": "北東",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "1LDK"
     },
     {
       "source": "SUUMO",
-      "title": "豊洲５（豊洲駅） 1億500万円",
+      "title": "室内ご覧頂けます！レインボーブリッジ&都心VIEW！1.05億44.04㎡",
       "price": 105000000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_koto/nc_20885112/",
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_koto/nc_21643513/",
       "area": 44.04,
       "floor": 35,
       "age_years": 4,
@@ -70,21 +70,21 @@
       "management_fee": 17500,
       "repair_reserve": 4600,
       "direction": "北西",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "1LDK"
     },
     {
       "source": "SUUMO",
-      "title": "室内ご覧頂けます！レインボーブリッジ&都心VIEW！1.05億44.04㎡",
+      "title": "豊洲５（豊洲駅） 1億500万円",
       "price": 105000000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_koto/nc_21643513/",
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_koto/nc_20885112/",
       "area": 44.04,
       "floor": 35,
       "age_years": 4,
       "management_fee": 17500,
       "repair_reserve": 4600,
       "direction": "北西",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "1LDK"
     },
     {
@@ -98,7 +98,7 @@
       "management_fee": 17300,
       "repair_reserve": 4500,
       "direction": "南西",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "1LDK"
     },
     {
@@ -112,7 +112,7 @@
       "management_fee": 17500,
       "repair_reserve": 4600,
       "direction": "北西",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "1LDK"
     },
     {
@@ -197,16 +197,6 @@
     },
     {
       "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1153666131/?DOWN=2&BKLISTID=002LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "ブランズタワー豊洲 8階 ３ＬＤＫ",
-      "floor": 8,
-      "layout": "3LDK",
-      "price": 192800000,
-      "age_years": 5,
-      "area": 76.91
-    },
-    {
-      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1019162291/?DOWN=2&BKLISTID=002LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "ブランズタワー豊洲 30階 ２ＬＤＫ",
       "floor": 30,
@@ -227,11 +217,31 @@
     },
     {
       "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1153666131/?DOWN=2&BKLISTID=002LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "ブランズタワー豊洲 8階 ３ＬＤＫ",
+      "floor": 8,
+      "layout": "3LDK",
+      "price": 192800000,
+      "age_years": 5,
+      "area": 76.91
+    },
+    {
+      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1021818591/?DOWN=2&BKLISTID=002LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "ブランズタワー豊洲 9階 ２ＬＤＫ",
       "floor": 9,
       "layout": "2LDK",
       "price": 116800000,
+      "age_years": 5,
+      "area": 56.41
+    },
+    {
+      "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1022928691/?DOWN=2&BKLISTID=002LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "ブランズタワー豊洲 34階 ２ＬＤＫ",
+      "floor": 34,
+      "layout": "2LDK",
+      "price": 144900000,
       "age_years": 5,
       "area": 56.41
     },
@@ -244,16 +254,6 @@
       "price": 135000000,
       "age_years": 5,
       "area": 58.02
-    },
-    {
-      "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1022928691/?DOWN=2&BKLISTID=002LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "ブランズタワー豊洲 34階 ２ＬＤＫ",
-      "floor": 34,
-      "layout": "2LDK",
-      "price": 144900000,
-      "age_years": 5,
-      "area": 56.41
     },
     {
       "source": "at home",
@@ -307,6 +307,16 @@
     },
     {
       "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1155618231/?DOWN=2&BKLISTID=002LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "ブランズタワー豊洲 34階 ２ＬＤＫ",
+      "floor": 34,
+      "layout": "2LDK",
+      "price": 144900000,
+      "age_years": 5,
+      "area": 56.41
+    },
+    {
+      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1022002391/?DOWN=2&BKLISTID=002LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "ブランズタワー豊洲 44階 ２ＬＤＫ",
       "floor": 44,
@@ -327,21 +337,11 @@
     },
     {
       "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1155618231/?DOWN=2&BKLISTID=002LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "ブランズタワー豊洲 34階 ２ＬＤＫ",
-      "floor": 34,
-      "layout": "2LDK",
-      "price": 144900000,
-      "age_years": 5,
-      "area": 56.41
-    },
-    {
-      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1116915106/?DOWN=2&BKLISTID=002LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "ブランズタワー豊洲 34階 ２ＬＤＫ",
       "floor": 34,
       "layout": "2LDK",
-      "price": 265000000,
+      "price": 239000000,
       "age_years": 5,
       "area": 84.79
     },
@@ -357,13 +357,12 @@
     },
     {
       "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1199821213/?DOWN=2&BKLISTID=002LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "ブランズタワー豊洲 11階 ３ＬＤＫ",
-      "floor": 11,
-      "layout": "3LDK",
-      "price": 218000000,
+      "url": "https://www.athome.co.jp/mansion/1192947617/?DOWN=2&BKLISTID=002LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "ブランズタワー豊洲 ２３Ｆ ２ＬＤＫ",
+      "layout": "2LDK",
+      "price": 258000000,
       "age_years": 5,
-      "area": 76.44
+      "area": 85.57
     },
     {
       "source": "at home",
@@ -377,15 +376,6 @@
     },
     {
       "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1192947617/?DOWN=2&BKLISTID=002LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "ブランズタワー豊洲 ２３Ｆ ２ＬＤＫ",
-      "layout": "2LDK",
-      "price": 258000000,
-      "age_years": 5,
-      "area": 85.57
-    },
-    {
-      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1197267324/?DOWN=2&BKLISTID=002LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "ブランズタワー豊洲 34階 ２ＬＤＫ",
       "floor": 34,
@@ -396,16 +386,6 @@
     },
     {
       "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1021589091/?DOWN=2&BKLISTID=002LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "ブランズタワー豊洲 11階 ２ＬＤＫ",
-      "floor": 11,
-      "layout": "2LDK",
-      "price": 124900000,
-      "age_years": 5,
-      "area": 57.02
-    },
-    {
-      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/6989735679/?DOWN=2&BKLISTID=002LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "ブランズタワー豊洲 10階 ２ＬＤＫ",
       "floor": 10,
@@ -413,6 +393,16 @@
       "price": 129000000,
       "age_years": 5,
       "area": 61.15
+    },
+    {
+      "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1021589091/?DOWN=2&BKLISTID=002LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "ブランズタワー豊洲 11階 ２ＬＤＫ",
+      "floor": 11,
+      "layout": "2LDK",
+      "price": 124900000,
+      "age_years": 5,
+      "area": 57.02
     },
     {
       "source": "at home",
@@ -436,16 +426,6 @@
     },
     {
       "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1019578587/?DOWN=2&BKLISTID=002LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "ブランズタワー豊洲 38階 １ＬＤＫ",
-      "floor": 38,
-      "layout": "1LDK",
-      "price": 94500000,
-      "age_years": 5,
-      "area": 43.41
-    },
-    {
-      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1175926837/?DOWN=2&BKLISTID=002LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "ブランズタワー豊洲 32階 ２ＬＤＫ",
       "floor": 32,
@@ -453,6 +433,16 @@
       "price": 129900000,
       "age_years": 5,
       "area": 56.41
+    },
+    {
+      "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1019578587/?DOWN=2&BKLISTID=002LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "ブランズタワー豊洲 38階 １ＬＤＫ",
+      "floor": 38,
+      "layout": "1LDK",
+      "price": 82500000,
+      "age_years": 5,
+      "area": 43.41
     },
     {
       "source": "at home",
@@ -542,16 +532,6 @@
       "price": 199800000,
       "age_years": 5,
       "area": 75.88
-    },
-    {
-      "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1154435831/?DOWN=2&BKLISTID=002LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "ブランズタワー豊洲 32階 ２ＬＤＫ",
-      "floor": 32,
-      "layout": "2LDK",
-      "price": 129900000,
-      "age_years": 5,
-      "area": 56.41
     },
     {
       "source": "at home",
@@ -669,7 +649,7 @@
       "management_fee": 23000,
       "repair_reserve": 6000,
       "direction": "北西",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "2LDK"
     },
     {
@@ -683,7 +663,7 @@
       "management_fee": 22500,
       "repair_reserve": 5800,
       "direction": "北西",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "2LDK"
     },
     {
@@ -711,7 +691,7 @@
       "management_fee": 36800,
       "repair_reserve": 9500,
       "direction": "北東",
-      "posted_date": "2026年12月3日",
+      "posted_date": "2026年12月6日",
       "layout": "2LDK"
     },
     {
@@ -739,7 +719,7 @@
       "management_fee": 22500,
       "repair_reserve": 5800,
       "direction": "北西",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "2LDK"
     },
     {
@@ -767,7 +747,7 @@
       "management_fee": 23000,
       "repair_reserve": 6000,
       "direction": "北西",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "2LDK"
     },
     {
@@ -781,7 +761,7 @@
       "management_fee": 22800,
       "repair_reserve": 5800,
       "direction": "北東",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "2LDK"
     },
     {
@@ -809,7 +789,7 @@
       "management_fee": 23200,
       "repair_reserve": 6000,
       "direction": "南西",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "2LDK"
     },
     {
@@ -823,7 +803,7 @@
       "management_fee": 24700,
       "repair_reserve": 6300,
       "direction": "南西",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "2LDK"
     },
     {
@@ -837,7 +817,7 @@
       "management_fee": 24700,
       "repair_reserve": 6300,
       "direction": "南西",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "2LDK"
     },
     {
@@ -851,7 +831,7 @@
       "management_fee": 23000,
       "repair_reserve": 6000,
       "direction": "北西",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "2LDK"
     },
     {
@@ -865,7 +845,7 @@
       "management_fee": 23200,
       "repair_reserve": 6000,
       "direction": "南西",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "2LDK"
     },
     {
@@ -893,7 +873,7 @@
       "management_fee": 25900,
       "repair_reserve": 6700,
       "direction": "北西",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "2LDK"
     },
     {
@@ -907,7 +887,7 @@
       "management_fee": 26200,
       "repair_reserve": 7000,
       "direction": "北西",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "2LDK"
     },
     {
@@ -921,7 +901,7 @@
       "management_fee": 29700,
       "repair_reserve": 7700,
       "direction": "北東",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "2LDK"
     },
     {
@@ -936,6 +916,20 @@
       "repair_reserve": 7600,
       "direction": "北西",
       "posted_date": "2026年12月4日",
+      "layout": "2LDK"
+    },
+    {
+      "source": "SUUMO",
+      "title": "豊洲５（豊洲駅） 2億3900万円",
+      "price": 239000000,
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_koto/nc_20696974/",
+      "area": 84.79,
+      "floor": 34,
+      "age_years": 4,
+      "management_fee": 33800,
+      "repair_reserve": 8700,
+      "direction": "北西",
+      "posted_date": "2026年12月6日",
       "layout": "2LDK"
     },
     {
@@ -963,7 +957,7 @@
       "management_fee": 34200,
       "repair_reserve": 8800,
       "direction": "北東",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "2LDK"
     },
     {
@@ -978,20 +972,6 @@
       "repair_reserve": 8800,
       "direction": "南東",
       "posted_date": "2026年12月4日",
-      "layout": "2LDK"
-    },
-    {
-      "source": "SUUMO",
-      "title": "豊洲５（豊洲駅） 2億6500万円",
-      "price": 265000000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_koto/nc_20696974/",
-      "area": 84.79,
-      "floor": 34,
-      "age_years": 4,
-      "management_fee": 33800,
-      "repair_reserve": 8700,
-      "direction": "北西",
-      "posted_date": "2026年12月5日",
       "layout": "2LDK"
     },
     {
@@ -1119,21 +1099,7 @@
       "management_fee": 32100,
       "repair_reserve": 8300,
       "direction": "南西",
-      "posted_date": "2026年12月4日",
-      "layout": "3LDK"
-    },
-    {
-      "source": "SUUMO",
-      "title": "毎週末オープンルーム開催中！37階部分専有面積76.91㎡の3LDK",
-      "price": 185000000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_koto/nc_78715365/",
-      "area": 76.91,
-      "floor": 37,
-      "age_years": 4,
-      "management_fee": 30700,
-      "repair_reserve": 7900,
-      "direction": "南東",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "3LDK"
     },
     {
@@ -1161,7 +1127,7 @@
       "management_fee": 30700,
       "repair_reserve": 7900,
       "direction": "南東",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "3LDK"
     },
     {
@@ -1175,21 +1141,21 @@
       "management_fee": 30700,
       "repair_reserve": 7900,
       "direction": "南東",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "3LDK"
     },
     {
       "source": "SUUMO",
-      "title": "【居住中の為事前予約が必要】ご自宅送迎によるご来店・ご内覧サービス実施中",
+      "title": "豊洲５（豊洲駅） 1億9980万円",
       "price": 199800000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_koto/nc_21922401/",
-      "area": 75.88,
-      "floor": 15,
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_koto/nc_78615765/",
+      "area": 73.49,
+      "floor": 40,
       "age_years": 4,
-      "management_fee": 30200,
-      "repair_reserve": 7800,
+      "management_fee": 29300,
+      "repair_reserve": 7600,
       "direction": "南西",
-      "posted_date": "2026年12月4日",
+      "posted_date": "2026年12月6日",
       "layout": "3LDK"
     },
     {
@@ -1208,16 +1174,16 @@
     },
     {
       "source": "SUUMO",
-      "title": "豊洲５（豊洲駅） 1億9980万円",
+      "title": "【居住中の為事前予約が必要】ご自宅送迎によるご来店・ご内覧サービス実施中",
       "price": 199800000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_koto/nc_78615765/",
-      "area": 73.49,
-      "floor": 40,
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_koto/nc_21922401/",
+      "area": 75.88,
+      "floor": 15,
       "age_years": 4,
-      "management_fee": 29300,
-      "repair_reserve": 7600,
+      "management_fee": 30200,
+      "repair_reserve": 7800,
       "direction": "南西",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "3LDK"
     },
     {
@@ -1231,7 +1197,7 @@
       "management_fee": 30500,
       "repair_reserve": 7800,
       "direction": "北東",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "3LDK"
     },
     {
@@ -1259,7 +1225,7 @@
       "management_fee": 33800,
       "repair_reserve": 8700,
       "direction": "北西",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "3LDK"
     },
     {
@@ -1273,7 +1239,7 @@
       "management_fee": 40700,
       "repair_reserve": 10500,
       "direction": "南西",
-      "posted_date": "2026年12月5日",
+      "posted_date": "2026年12月6日",
       "layout": "3LDK"
     },
     {
