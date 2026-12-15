@@ -1,7 +1,7 @@
 {
   "property_name": "パークタワー晴海",
-  "last_updated": "2026-12-14T09:59:14.477441+00:00",
-  "total_listings": 170,
+  "last_updated": "2026-12-15T16:03:27.880442+00:00",
+  "total_listings": 172,
   "listings": [
     {
       "source": "SUUMO",
@@ -189,7 +189,7 @@
       "url": "https://www.athome.co.jp/mansion/6992612584/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "パークタワー晴海 1004 ３ＬＤＫ",
       "layout": "3LDK",
-      "price": 169000000,
+      "price": 155000000,
       "age_years": 7,
       "area": 78.59
     },
@@ -485,11 +485,21 @@
     },
     {
       "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1022540591/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 27階 ３ＬＤＫ",
+      "floor": 27,
+      "layout": "3LDK",
+      "price": 156000000,
+      "age_years": 7,
+      "area": 70.84
+    },
+    {
+      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1150891013/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "パークタワー晴海 26階 ３ＬＤＫ",
       "floor": 26,
       "layout": "3LDK",
-      "price": 129800000,
+      "price": 119800000,
       "age_years": 7,
       "area": 72.77
     },
@@ -532,6 +542,16 @@
       "price": 109500000,
       "age_years": 7,
       "area": 63.1
+    },
+    {
+      "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1155307831/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 24階 ３ＬＤＫ",
+      "floor": 24,
+      "layout": "3LDK",
+      "price": 129800000,
+      "age_years": 7,
+      "area": 67.82
     },
     {
       "source": "at home",
@@ -853,7 +873,7 @@
       "management_fee": 20510,
       "repair_reserve": 10730,
       "direction": "南",
-      "posted_date": "2026年12月13日",
+      "posted_date": "2026年12月14日",
       "layout": "2LDK"
     },
     {
@@ -909,7 +929,7 @@
       "management_fee": 23680,
       "repair_reserve": 12390,
       "direction": "東",
-      "posted_date": "2026年12月14日",
+      "posted_date": "2026年12月15日",
       "layout": "2LDK"
     },
     {
@@ -942,9 +962,9 @@
     },
     {
       "source": "SUUMO",
-      "title": "◆＼諸費用欄をお見逃しなく／◆詳細は物件概要『諸費用欄』をご確認ください",
+      "title": "月島駅徒歩12分好立地◎南向き45階部分＆全居室がバルコニーに面する開放感",
       "price": 153000000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_21730825/",
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_21660980/",
       "area": 70.84,
       "floor": 45,
       "age_years": 6,
@@ -956,16 +976,16 @@
     },
     {
       "source": "SUUMO",
-      "title": "月島駅徒歩12分好立地◎南向き45階部分＆全居室がバルコニーに面する開放感",
+      "title": "◆＼諸費用欄をお見逃しなく／◆詳細は物件概要『諸費用欄』をご確認ください",
       "price": 153000000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_21660980/",
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_21730825/",
       "area": 70.84,
       "floor": 45,
       "age_years": 6,
       "management_fee": 23020,
       "repair_reserve": 12040,
       "direction": "南",
-      "posted_date": "2026年12月13日",
+      "posted_date": "2026年12月14日",
       "layout": "2LDK"
     },
     {
@@ -993,21 +1013,7 @@
       "management_fee": 17710,
       "repair_reserve": 9260,
       "direction": "北",
-      "posted_date": "2026年12月13日",
-      "layout": "2LDK"
-    },
-    {
-      "source": "SUUMO",
-      "title": "晴海２（月島駅） 9350万円",
-      "price": 93500000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22247164/",
-      "area": 54.48,
-      "floor": 17,
-      "age_years": 6,
-      "management_fee": 17710,
-      "repair_reserve": 9260,
-      "direction": "北",
-      "posted_date": "2026年12月13日",
+      "posted_date": "2026年12月14日",
       "layout": "2LDK"
     },
     {
@@ -1021,7 +1027,21 @@
       "management_fee": 17710,
       "repair_reserve": 9260,
       "direction": "北",
-      "posted_date": "2026年12月12日",
+      "posted_date": "2026年12月15日",
+      "layout": "2LDK"
+    },
+    {
+      "source": "SUUMO",
+      "title": "晴海２（月島駅） 9350万円",
+      "price": 93500000,
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22247164/",
+      "area": 54.48,
+      "floor": 17,
+      "age_years": 6,
+      "management_fee": 17710,
+      "repair_reserve": 9260,
+      "direction": "北",
+      "posted_date": "2026年12月14日",
       "layout": "2LDK"
     },
     {
@@ -1035,7 +1055,7 @@
       "management_fee": 18650,
       "repair_reserve": 9750,
       "direction": "西",
-      "posted_date": "2026年12月13日",
+      "posted_date": "2026年12月14日",
       "layout": "2LDK"
     },
     {
@@ -1049,21 +1069,7 @@
       "management_fee": 23290,
       "repair_reserve": 12180,
       "direction": "北",
-      "posted_date": "2026年12月13日",
-      "layout": "2LDK"
-    },
-    {
-      "source": "SUUMO",
-      "title": "晴海２（月島駅） 1億950万円",
-      "price": 109500000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_21765521/",
-      "area": 63.1,
-      "floor": 12,
-      "age_years": 6,
-      "management_fee": 20510,
-      "repair_reserve": 10730,
-      "direction": "南",
-      "posted_date": "2026年12月13日",
+      "posted_date": "2026年12月14日",
       "layout": "2LDK"
     },
     {
@@ -1071,6 +1077,20 @@
       "title": "晴海２（月島駅） 1億950万円",
       "price": 109500000,
       "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_21901048/",
+      "area": 63.1,
+      "floor": 12,
+      "age_years": 6,
+      "management_fee": 20510,
+      "repair_reserve": 10730,
+      "direction": "南",
+      "posted_date": "2026年12月14日",
+      "layout": "2LDK"
+    },
+    {
+      "source": "SUUMO",
+      "title": "晴海２（月島駅） 1億950万円",
+      "price": 109500000,
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_21765521/",
       "area": 63.1,
       "floor": 12,
       "age_years": 6,
@@ -1091,7 +1111,7 @@
       "management_fee": 20510,
       "repair_reserve": 10730,
       "direction": "南",
-      "posted_date": "2026年12月12日",
+      "posted_date": "2026年12月15日",
       "layout": "2LDK"
     },
     {
@@ -1119,7 +1139,7 @@
       "management_fee": 20510,
       "repair_reserve": 10730,
       "direction": "南",
-      "posted_date": "2026年12月14日",
+      "posted_date": "2026年12月15日",
       "layout": "2LDK"
     },
     {
@@ -1133,7 +1153,7 @@
       "management_fee": 23680,
       "repair_reserve": 12390,
       "direction": "東",
-      "posted_date": "2026年12月13日",
+      "posted_date": "2026年12月14日",
       "layout": "2LDK"
     },
     {
@@ -1161,7 +1181,7 @@
       "management_fee": 20510,
       "repair_reserve": 7570,
       "direction": "南",
-      "posted_date": "2026年12月13日",
+      "posted_date": "2026年12月14日",
       "layout": "2LDK"
     },
     {
@@ -1175,7 +1195,7 @@
       "management_fee": 13880,
       "repair_reserve": 26530,
       "direction": "東",
-      "posted_date": "2026年12月13日",
+      "posted_date": "2026年12月14日",
       "layout": "2LDK"
     },
     {
@@ -1189,7 +1209,7 @@
       "management_fee": 22510,
       "repair_reserve": 11770,
       "direction": "北",
-      "posted_date": "2026年12月13日",
+      "posted_date": "2026年12月14日",
       "layout": "2LDK"
     },
     {
@@ -1203,7 +1223,7 @@
       "management_fee": 26740,
       "repair_reserve": 13990,
       "direction": "北",
-      "posted_date": "2026年12月13日",
+      "posted_date": "2026年12月14日",
       "layout": "2LDK"
     },
     {
@@ -1217,7 +1237,7 @@
       "management_fee": 22510,
       "repair_reserve": 11770,
       "direction": "北",
-      "posted_date": "2026年12月9日",
+      "posted_date": "2026年12月15日",
       "layout": "2LDK"
     },
     {
@@ -1354,7 +1374,7 @@
     {
       "source": "SUUMO",
       "title": "・26階部分の72.77m2／3LDK！・水と緑の織り成す上質な住まい",
-      "price": 129800000,
+      "price": 119800000,
       "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22108501/",
       "area": 72.77,
       "floor": 26,
@@ -1390,7 +1410,7 @@
       "management_fee": 23020,
       "repair_reserve": 12040,
       "direction": "南",
-      "posted_date": "2026年12月13日",
+      "posted_date": "2026年12月14日",
       "layout": "3LDK"
     },
     {
@@ -1404,7 +1424,7 @@
       "management_fee": 25540,
       "repair_reserve": 13360,
       "direction": "南",
-      "posted_date": "2026年12月13日",
+      "posted_date": "2026年12月14日",
       "layout": "3LDK"
     },
     {
@@ -1460,7 +1480,7 @@
       "management_fee": 34470,
       "repair_reserve": 18030,
       "direction": "南",
-      "posted_date": "2026年12月13日",
+      "posted_date": "2026年12月14日",
       "layout": "3LDK"
     },
     {
@@ -1488,7 +1508,7 @@
       "management_fee": 29320,
       "repair_reserve": 15340,
       "direction": "北",
-      "posted_date": "2026年12月13日",
+      "posted_date": "2026年12月14日",
       "layout": "3LDK"
     },
     {
@@ -1502,13 +1522,13 @@
       "management_fee": 25570,
       "repair_reserve": 9440,
       "direction": "南",
-      "posted_date": "2026年12月13日",
+      "posted_date": "2026年12月14日",
       "layout": "3LDK"
     },
     {
       "source": "SUUMO",
-      "title": "晴海２（月島駅） 1億480万円",
-      "price": 104800000,
+      "title": "晴海２（月島駅） 9980万円",
+      "price": 99800000,
       "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22339283/",
       "area": 67.82,
       "floor": 8,
@@ -1516,7 +1536,7 @@
       "management_fee": 22040,
       "repair_reserve": 11530,
       "direction": "北",
-      "posted_date": "2026年12月9日",
+      "posted_date": "2026年12月15日",
       "layout": "3LDK"
     },
     {
@@ -1530,7 +1550,7 @@
       "management_fee": 23710,
       "repair_reserve": 12400,
       "direction": "東",
-      "posted_date": "2026年12月13日",
+      "posted_date": "2026年12月14日",
       "layout": "3LDK"
     },
     {
@@ -1544,7 +1564,7 @@
       "management_fee": 23290,
       "repair_reserve": 12180,
       "direction": "北",
-      "posted_date": "2026年12月13日",
+      "posted_date": "2026年12月14日",
       "layout": "3LDK"
     },
     {
@@ -1577,20 +1597,6 @@
     },
     {
       "source": "SUUMO",
-      "title": "晴海２（月島駅） 1億3000万円",
-      "price": 130000000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22210059/",
-      "area": 69.25,
-      "floor": 43,
-      "age_years": 6,
-      "management_fee": 22510,
-      "repair_reserve": 11770,
-      "direction": "北",
-      "posted_date": "2026年12月13日",
-      "layout": "3LDK"
-    },
-    {
-      "source": "SUUMO",
       "title": "【当社限定】諸費用還元フェア実施中！詳細は【物件概要】の【諸費用欄】必見！",
       "price": 130000000,
       "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_21990026/",
@@ -1600,7 +1606,21 @@
       "management_fee": 22510,
       "repair_reserve": 11770,
       "direction": "北",
-      "posted_date": "2026年12月13日",
+      "posted_date": "2026年12月15日",
+      "layout": "3LDK"
+    },
+    {
+      "source": "SUUMO",
+      "title": "晴海２（月島駅） 1億3000万円",
+      "price": 130000000,
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22210059/",
+      "area": 69.25,
+      "floor": 43,
+      "age_years": 6,
+      "management_fee": 22510,
+      "repair_reserve": 11770,
+      "direction": "北",
+      "posted_date": "2026年12月14日",
       "layout": "3LDK"
     },
     {
@@ -1628,7 +1648,7 @@
       "management_fee": 22240,
       "repair_reserve": 11630,
       "direction": "北",
-      "posted_date": "2026年12月13日",
+      "posted_date": "2026年12月14日",
       "layout": "3LDK"
     },
     {
@@ -1642,7 +1662,7 @@
       "management_fee": 22420,
       "repair_reserve": 11720,
       "direction": "東",
-      "posted_date": "2026年12月14日",
+      "posted_date": "2026年12月15日",
       "layout": "3LDK"
     },
     {
@@ -1670,7 +1690,7 @@
       "management_fee": 22240,
       "repair_reserve": 11630,
       "direction": "北",
-      "posted_date": "2026年12月13日",
+      "posted_date": "2026年12月14日",
       "layout": "3LDK"
     },
     {
@@ -1684,7 +1704,7 @@
       "management_fee": 26740,
       "repair_reserve": 13990,
       "direction": "北",
-      "posted_date": "2026年12月13日",
+      "posted_date": "2026年12月14日",
       "layout": "3LDK"
     },
     {
@@ -1698,20 +1718,6 @@
       "management_fee": 26740,
       "repair_reserve": 9870,
       "direction": "北",
-      "posted_date": "2026年12月13日",
-      "layout": "3LDK"
-    },
-    {
-      "source": "SUUMO",
-      "title": "晴海２（月島駅） 1億4800万円",
-      "price": 148000000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_21227048/",
-      "area": 82.27,
-      "floor": 12,
-      "age_years": 6,
-      "management_fee": 26740,
-      "repair_reserve": 9870,
-      "direction": "北西",
       "posted_date": "2026年12月14日",
       "layout": "3LDK"
     },
@@ -1726,7 +1732,7 @@
       "management_fee": 22910,
       "repair_reserve": 11990,
       "direction": "西",
-      "posted_date": "2026年12月13日",
+      "posted_date": "2026年12月14日",
       "layout": "3LDK"
     },
     {
@@ -1740,21 +1746,7 @@
       "management_fee": 26740,
       "repair_reserve": 13990,
       "direction": "北",
-      "posted_date": "2026年12月13日",
-      "layout": "3LDK"
-    },
-    {
-      "source": "SUUMO",
-      "title": "晴海２（月島駅） 1億4900万円",
-      "price": 149000000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22076680/",
-      "area": 82.27,
-      "floor": 24,
-      "age_years": 6,
-      "management_fee": 26740,
-      "repair_reserve": 13990,
-      "direction": "北",
-      "posted_date": "2026年12月13日",
+      "posted_date": "2026年12月14日",
       "layout": "3LDK"
     },
     {
@@ -1768,7 +1760,35 @@
       "management_fee": 26740,
       "repair_reserve": 13990,
       "direction": "北",
-      "posted_date": "2026年12月13日",
+      "posted_date": "2026年12月14日",
+      "layout": "3LDK"
+    },
+    {
+      "source": "SUUMO",
+      "title": "晴海２（月島駅） 1億4900万円",
+      "price": 149000000,
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22076680/",
+      "area": 82.27,
+      "floor": 24,
+      "age_years": 6,
+      "management_fee": 26740,
+      "repair_reserve": 13990,
+      "direction": "北",
+      "posted_date": "2026年12月14日",
+      "layout": "3LDK"
+    },
+    {
+      "source": "SUUMO",
+      "title": "晴海２（月島駅） 1億4980万円",
+      "price": 149800000,
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_78107879/",
+      "area": 70.09,
+      "floor": 12,
+      "age_years": 6,
+      "management_fee": 22780,
+      "repair_reserve": 11920,
+      "direction": "南",
+      "posted_date": "2026年12月14日",
       "layout": "3LDK"
     },
     {
