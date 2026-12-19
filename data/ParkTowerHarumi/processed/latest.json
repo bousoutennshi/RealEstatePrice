@@ -1,6 +1,6 @@
 {
   "property_name": "パークタワー晴海",
-  "last_updated": "2026-12-18T01:22:52.522551+00:00",
+  "last_updated": "2026-12-19T01:09:30.784850+00:00",
   "total_listings": 179,
   "listings": [
     {
@@ -14,7 +14,7 @@
       "management_fee": 14080,
       "repair_reserve": 7370,
       "direction": "北",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "1LDK"
     },
     {
@@ -28,7 +28,7 @@
       "management_fee": 14080,
       "repair_reserve": 7370,
       "direction": "北",
-      "posted_date": "2026年12月16日",
+      "posted_date": "2026年12月18日",
       "layout": "1LDK"
     },
     {
@@ -395,16 +395,6 @@
     },
     {
       "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1151594714/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "パークタワー晴海 22階 ３ＬＤＫ",
-      "floor": 22,
-      "layout": "3LDK",
-      "price": 149900000,
-      "age_years": 7,
-      "area": 72.94
-    },
-    {
-      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1012981091/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "パークタワー晴海 6階 ３ＬＤＫ",
       "floor": 6,
@@ -412,6 +402,16 @@
       "price": 228000000,
       "age_years": 7,
       "area": 82.85
+    },
+    {
+      "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1151594714/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 22階 ３ＬＤＫ",
+      "floor": 22,
+      "layout": "3LDK",
+      "price": 149900000,
+      "age_years": 7,
+      "area": 72.94
     },
     {
       "source": "at home",
@@ -635,16 +635,6 @@
     },
     {
       "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/6992840467/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "パークタワー晴海 43階 ３ＬＤＫ",
-      "floor": 43,
-      "layout": "3LDK",
-      "price": 248000000,
-      "age_years": 7,
-      "area": 95.43
-    },
-    {
-      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1021955091/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "パークタワー晴海 36階 ３ＬＤＫ",
       "floor": 36,
@@ -652,6 +642,16 @@
       "price": 155000000,
       "age_years": 7,
       "area": 68.97
+    },
+    {
+      "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/6992840467/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 43階 ３ＬＤＫ",
+      "floor": 43,
+      "layout": "3LDK",
+      "price": 248000000,
+      "age_years": 7,
+      "area": 95.43
     },
     {
       "source": "at home",
@@ -679,7 +679,7 @@
       "title": "パークタワー晴海 43階 ３ＬＤＫ",
       "floor": 43,
       "layout": "3LDK",
-      "price": 150000000,
+      "price": 130000000,
       "age_years": 7,
       "area": 69.25
     },
@@ -815,16 +815,6 @@
     },
     {
       "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1023241691/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "パークタワー晴海 29階 ２ＬＤＫ",
-      "floor": 29,
-      "layout": "2LDK",
-      "price": 263000000,
-      "age_years": 7,
-      "area": 82.85
-    },
-    {
-      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/6993062307/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "パークタワー晴海 8階 ３ＬＤＫ",
       "floor": 8,
@@ -875,16 +865,6 @@
     },
     {
       "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1192635719/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "パークタワー晴海 22階 ３ＬＤＫ",
-      "floor": 22,
-      "layout": "3LDK",
-      "price": 149900000,
-      "age_years": 7,
-      "area": 72.94
-    },
-    {
-      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1183459037/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "パークタワー晴海 4階 ３ＳＬＤＫ",
       "floor": 4,
@@ -905,11 +885,21 @@
     },
     {
       "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1153239031/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 43階 ３ＬＤＫ",
+      "floor": 43,
+      "layout": "3LDK",
+      "price": 130000000,
+      "age_years": 7,
+      "area": 69.25
+    },
+    {
+      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1198599428/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "パークタワー晴海 22階 ３ＬＤＫ",
       "floor": 22,
       "layout": "3LDK",
-      "price": 149900000,
+      "price": 144900000,
       "age_years": 7,
       "area": 72.94
     },
@@ -922,6 +912,16 @@
       "price": 155980000,
       "age_years": 7,
       "area": 70.84
+    },
+    {
+      "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1199600313/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 22階 ３ＬＤＫ",
+      "floor": 22,
+      "layout": "3LDK",
+      "price": 144900000,
+      "age_years": 7,
+      "area": 72.94
     },
     {
       "source": "at home",
@@ -948,7 +948,7 @@
       "url": "https://www.athome.co.jp/mansion/1198752724/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "パークタワー晴海 ２２Ｆ ３ＬＤＫ",
       "layout": "3LDK",
-      "price": 149900000,
+      "price": 144900000,
       "age_years": 7,
       "area": 72.94
     },
@@ -963,7 +963,7 @@
       "management_fee": 20510,
       "repair_reserve": 10730,
       "direction": "南",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "2LDK"
     },
     {
@@ -977,7 +977,7 @@
       "management_fee": 20510,
       "repair_reserve": 10730,
       "direction": "南",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "2LDK"
     },
     {
@@ -1019,7 +1019,7 @@
       "management_fee": 23680,
       "repair_reserve": 12390,
       "direction": "東",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "2LDK"
     },
     {
@@ -1033,21 +1033,21 @@
       "management_fee": 25540,
       "repair_reserve": 13360,
       "direction": "南",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "2LDK"
     },
     {
       "source": "SUUMO",
-      "title": "◆＼諸費用欄をお見逃しなく／◆詳細は物件概要『諸費用欄』をご確認ください",
-      "price": 153000000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_21730825/",
-      "area": 70.84,
-      "floor": 45,
+      "title": "◇地上48階建の超高層タワーレジデンス◇-オリエンタルランド監修の邸宅-",
+      "price": 109800000,
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_20799743/",
+      "area": 57.38,
+      "floor": 3,
       "age_years": 6,
-      "management_fee": 23020,
-      "repair_reserve": 12040,
-      "direction": "南",
-      "posted_date": "2026年12月17日",
+      "management_fee": 18650,
+      "repair_reserve": 9750,
+      "direction": "西",
+      "posted_date": "2026年11月16日",
       "layout": "2LDK"
     },
     {
@@ -1061,7 +1061,21 @@
       "management_fee": 23020,
       "repair_reserve": 12040,
       "direction": "南",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
+      "layout": "2LDK"
+    },
+    {
+      "source": "SUUMO",
+      "title": "◆＼諸費用欄をお見逃しなく／◆詳細は物件概要『諸費用欄』をご確認ください",
+      "price": 153000000,
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_21730825/",
+      "area": 70.84,
+      "floor": 45,
+      "age_years": 6,
+      "management_fee": 23020,
+      "repair_reserve": 12040,
+      "direction": "南",
+      "posted_date": "2026年12月18日",
       "layout": "2LDK"
     },
     {
@@ -1075,21 +1089,7 @@
       "management_fee": 17710,
       "repair_reserve": 9260,
       "direction": "北",
-      "posted_date": "2026年12月17日",
-      "layout": "2LDK"
-    },
-    {
-      "source": "SUUMO",
-      "title": "晴海２（月島駅） 9350万円",
-      "price": 93500000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22389169/",
-      "area": 54.48,
-      "floor": 17,
-      "age_years": 6,
-      "management_fee": 17710,
-      "repair_reserve": 9260,
-      "direction": "北",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "2LDK"
     },
     {
@@ -1097,6 +1097,20 @@
       "title": "晴海２（月島駅） 9350万円",
       "price": 93500000,
       "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22229679/",
+      "area": 54.48,
+      "floor": 17,
+      "age_years": 6,
+      "management_fee": 17710,
+      "repair_reserve": 9260,
+      "direction": "北",
+      "posted_date": "2026年12月18日",
+      "layout": "2LDK"
+    },
+    {
+      "source": "SUUMO",
+      "title": "晴海２（月島駅） 9350万円",
+      "price": 93500000,
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22389169/",
       "area": 54.48,
       "floor": 17,
       "age_years": 6,
@@ -1117,7 +1131,7 @@
       "management_fee": 18650,
       "repair_reserve": 9750,
       "direction": "西",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "2LDK"
     },
     {
@@ -1131,21 +1145,7 @@
       "management_fee": 23290,
       "repair_reserve": 12180,
       "direction": "北",
-      "posted_date": "2026年12月17日",
-      "layout": "2LDK"
-    },
-    {
-      "source": "SUUMO",
-      "title": "晴海２（月島駅） 1億950万円",
-      "price": 109500000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_21901048/",
-      "area": 63.1,
-      "floor": 12,
-      "age_years": 6,
-      "management_fee": 20510,
-      "repair_reserve": 10730,
-      "direction": "南",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "2LDK"
     },
     {
@@ -1159,7 +1159,21 @@
       "management_fee": 20510,
       "repair_reserve": 10730,
       "direction": "南",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
+      "layout": "2LDK"
+    },
+    {
+      "source": "SUUMO",
+      "title": "晴海２（月島駅） 1億950万円",
+      "price": 109500000,
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_21901048/",
+      "area": 63.1,
+      "floor": 12,
+      "age_years": 6,
+      "management_fee": 20510,
+      "repair_reserve": 10730,
+      "direction": "南",
+      "posted_date": "2026年12月18日",
       "layout": "2LDK"
     },
     {
@@ -1187,21 +1201,7 @@
       "management_fee": 18650,
       "repair_reserve": 9750,
       "direction": "西",
-      "posted_date": "2026年12月17日",
-      "layout": "2LDK"
-    },
-    {
-      "source": "SUUMO",
-      "title": "晴海２（月島駅） 1億2580万円",
-      "price": 125800000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22241341/",
-      "area": 63.1,
-      "floor": 26,
-      "age_years": 6,
-      "management_fee": 20510,
-      "repair_reserve": 10730,
-      "direction": "南",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "2LDK"
     },
     {
@@ -1215,7 +1215,7 @@
       "management_fee": 23680,
       "repair_reserve": 12390,
       "direction": "東",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "2LDK"
     },
     {
@@ -1229,7 +1229,7 @@
       "management_fee": 20510,
       "repair_reserve": 7570,
       "direction": "南",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "2LDK"
     },
     {
@@ -1243,7 +1243,7 @@
       "management_fee": 20510,
       "repair_reserve": 7570,
       "direction": "南",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "2LDK"
     },
     {
@@ -1257,21 +1257,7 @@
       "management_fee": 13880,
       "repair_reserve": 26530,
       "direction": "東",
-      "posted_date": "2026年12月17日",
-      "layout": "2LDK"
-    },
-    {
-      "source": "SUUMO",
-      "title": "晴海２（豊洲駅） 1億6800万円",
-      "price": 168000000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_21134702/",
-      "area": 69.25,
-      "floor": 46,
-      "age_years": 6,
-      "management_fee": 22510,
-      "repair_reserve": 11770,
-      "direction": "北",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "2LDK"
     },
     {
@@ -1285,7 +1271,21 @@
       "management_fee": 26740,
       "repair_reserve": 13990,
       "direction": "北",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
+      "layout": "2LDK"
+    },
+    {
+      "source": "SUUMO",
+      "title": "晴海２（豊洲駅） 1億6800万円",
+      "price": 168000000,
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_21134702/",
+      "area": 69.25,
+      "floor": 46,
+      "age_years": 6,
+      "management_fee": 22510,
+      "repair_reserve": 11770,
+      "direction": "北",
+      "posted_date": "2026年12月18日",
       "layout": "2LDK"
     },
     {
@@ -1313,7 +1313,7 @@
       "management_fee": 26710,
       "repair_reserve": 14080,
       "direction": "南",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "2LDK"
     },
     {
@@ -1444,7 +1444,7 @@
       "management_fee": 23650,
       "repair_reserve": 12370,
       "direction": "西",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
@@ -1458,7 +1458,7 @@
       "management_fee": 23020,
       "repair_reserve": 12040,
       "direction": "南",
-      "posted_date": "2026年12月12日",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
@@ -1472,7 +1472,7 @@
       "management_fee": 23020,
       "repair_reserve": 12040,
       "direction": "南",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
@@ -1500,7 +1500,7 @@
       "management_fee": 26740,
       "repair_reserve": 13990,
       "direction": "北",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
@@ -1514,7 +1514,7 @@
       "management_fee": 25370,
       "repair_reserve": 13370,
       "direction": "南",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
@@ -1528,21 +1528,21 @@
       "management_fee": 34470,
       "repair_reserve": 18030,
       "direction": "南",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
       "source": "SUUMO",
       "title": "◆＼諸費用欄もお見逃しなく／◆詳細は物件概要『諸費用欄』をご確認ください",
-      "price": 169000000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_21695851/",
+      "price": 155000000,
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22448522/",
       "area": 78.59,
       "floor": 10,
       "age_years": 6,
       "management_fee": 25540,
       "repair_reserve": 13360,
       "direction": "南",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
@@ -1556,7 +1556,7 @@
       "management_fee": 29320,
       "repair_reserve": 15340,
       "direction": "北",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
@@ -1570,7 +1570,7 @@
       "management_fee": 25570,
       "repair_reserve": 9440,
       "direction": "南",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
@@ -1584,7 +1584,7 @@
       "management_fee": 22040,
       "repair_reserve": 11530,
       "direction": "北",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
@@ -1598,7 +1598,7 @@
       "management_fee": 23710,
       "repair_reserve": 12400,
       "direction": "東",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
@@ -1612,7 +1612,7 @@
       "management_fee": 23290,
       "repair_reserve": 12180,
       "direction": "北",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
@@ -1640,21 +1640,21 @@
       "management_fee": 23020,
       "repair_reserve": 12040,
       "direction": "南",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
       "source": "SUUMO",
-      "title": "晴海２（月島駅） 1億3000万円",
-      "price": 130000000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22210059/",
-      "area": 69.25,
-      "floor": 43,
+      "title": "■日当たり眺望良好な44階部分　■長谷工が売主につき諸費用が抑えられます",
+      "price": 128000000,
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_77594054/",
+      "area": 70.5,
+      "floor": 44,
       "age_years": 6,
-      "management_fee": 22510,
-      "repair_reserve": 11770,
-      "direction": "北",
-      "posted_date": "2026年12月17日",
+      "management_fee": 22910,
+      "repair_reserve": 11990,
+      "direction": "西",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
@@ -1668,7 +1668,21 @@
       "management_fee": 22510,
       "repair_reserve": 11770,
       "direction": "北",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
+      "layout": "3LDK"
+    },
+    {
+      "source": "SUUMO",
+      "title": "晴海２（月島駅） 1億3000万円",
+      "price": 130000000,
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22210059/",
+      "area": 69.25,
+      "floor": 43,
+      "age_years": 6,
+      "management_fee": 22510,
+      "repair_reserve": 11770,
+      "direction": "北",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
@@ -1682,7 +1696,7 @@
       "management_fee": 23020,
       "repair_reserve": 12040,
       "direction": "南",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
@@ -1696,7 +1710,7 @@
       "management_fee": 22240,
       "repair_reserve": 11630,
       "direction": "北",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
@@ -1710,7 +1724,7 @@
       "management_fee": 22420,
       "repair_reserve": 11720,
       "direction": "東",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
@@ -1724,7 +1738,7 @@
       "management_fee": 23020,
       "repair_reserve": 12040,
       "direction": "南",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
@@ -1738,7 +1752,7 @@
       "management_fee": 22240,
       "repair_reserve": 11630,
       "direction": "北",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
@@ -1752,7 +1766,7 @@
       "management_fee": 26740,
       "repair_reserve": 13990,
       "direction": "北",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
@@ -1766,7 +1780,7 @@
       "management_fee": 26740,
       "repair_reserve": 9870,
       "direction": "北",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
@@ -1780,35 +1794,7 @@
       "management_fee": 26740,
       "repair_reserve": 13990,
       "direction": "北",
-      "posted_date": "2026年12月17日",
-      "layout": "3LDK"
-    },
-    {
-      "source": "SUUMO",
-      "title": "■日当たり眺望良好な44階部分　■長谷工が売主につき諸費用が抑えられます",
-      "price": 149000000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_77594054/",
-      "area": 70.5,
-      "floor": 44,
-      "age_years": 6,
-      "management_fee": 22910,
-      "repair_reserve": 11990,
-      "direction": "西",
-      "posted_date": "2026年12月17日",
-      "layout": "3LDK"
-    },
-    {
-      "source": "SUUMO",
-      "title": "1億4 900万円　82.27㎡ 3LDK 北・西向き角部屋住戸",
-      "price": 149000000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22064290/",
-      "area": 82.27,
-      "floor": 24,
-      "age_years": 6,
-      "management_fee": 26740,
-      "repair_reserve": 13990,
-      "direction": "北",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
@@ -1822,7 +1808,21 @@
       "management_fee": 26740,
       "repair_reserve": 13990,
       "direction": "北",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
+      "layout": "3LDK"
+    },
+    {
+      "source": "SUUMO",
+      "title": "1億4 900万円　82.27㎡ 3LDK 北・西向き角部屋住戸",
+      "price": 149000000,
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22064290/",
+      "area": 82.27,
+      "floor": 24,
+      "age_years": 6,
+      "management_fee": 26740,
+      "repair_reserve": 13990,
+      "direction": "北",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
@@ -1836,7 +1836,7 @@
       "management_fee": 22780,
       "repair_reserve": 11920,
       "direction": "南",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
@@ -1850,7 +1850,7 @@
       "management_fee": 22780,
       "repair_reserve": 11920,
       "direction": "南",
-      "posted_date": "2026年12月17日",
+      "posted_date": "2026年12月18日",
       "layout": "3LDK"
     },
     {
@@ -1869,15 +1869,15 @@
     {
       "source": "Rehouse",
       "title": "パークタワー晴海",
-      "url": "https://www.rehouse.co.jp/buy/mansion/bkdetail/FSFBUA08/",
-      "price": 132900000,
+      "url": "https://www.rehouse.co.jp/buy/mansion/bkdetail/FBPBGA57/",
+      "price": 130000000,
       "layout": "3LDK",
-      "area": 68.42,
-      "floor": 31,
+      "area": 69.25,
+      "floor": 43,
       "age_years": 6,
       "direction": "北",
-      "management_fee": 22240,
-      "repair_reserve": 11630
+      "management_fee": 22510,
+      "repair_reserve": 11770
     },
     {
       "source": "Rehouse",
@@ -1895,6 +1895,19 @@
     {
       "source": "Rehouse",
       "title": "パークタワー晴海",
+      "url": "https://www.rehouse.co.jp/buy/mansion/bkdetail/FSFBUA08/",
+      "price": 132900000,
+      "layout": "3LDK",
+      "area": 68.42,
+      "floor": 31,
+      "age_years": 6,
+      "direction": "北",
+      "management_fee": 22240,
+      "repair_reserve": 11630
+    },
+    {
+      "source": "Rehouse",
+      "title": "パークタワー晴海",
       "url": "https://www.rehouse.co.jp/buy/mansion/bkdetail/FK7BGA56/",
       "price": 298000000,
       "layout": "3LDK",
@@ -1904,19 +1917,6 @@
       "direction": "南",
       "management_fee": 34470,
       "repair_reserve": 18030
-    },
-    {
-      "source": "Rehouse",
-      "title": "パークタワー晴海",
-      "url": "https://www.rehouse.co.jp/buy/mansion/bkdetail/FBPBGA57/",
-      "price": 150000000,
-      "layout": "3LDK",
-      "area": 69.25,
-      "floor": 43,
-      "age_years": 6,
-      "direction": "北",
-      "management_fee": 22510,
-      "repair_reserve": 11770
     },
     {
       "source": "Rehouse",
