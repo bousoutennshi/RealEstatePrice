@@ -1,7 +1,7 @@
 {
   "property_name": "パークタワー晴海",
-  "last_updated": "2026-12-23T02:05:56.146605+00:00",
-  "total_listings": 174,
+  "last_updated": "2026-12-24T02:23:53.671482+00:00",
+  "total_listings": 186,
   "listings": [
     {
       "source": "SUUMO",
@@ -14,7 +14,7 @@
       "management_fee": 14080,
       "repair_reserve": 7370,
       "direction": "北",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "1LDK"
     },
     {
@@ -87,16 +87,6 @@
     },
     {
       "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1029511290/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "パークタワー晴海 6階 ３ＬＤＫ",
-      "floor": 6,
-      "layout": "3LDK",
-      "price": 228000000,
-      "age_years": 7,
-      "area": 82.85
-    },
-    {
-      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1152741714/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "パークタワー晴海 12階 ２ＬＤＫ",
       "floor": 12,
@@ -104,6 +94,16 @@
       "price": 228000000,
       "age_years": 7,
       "area": 78.67
+    },
+    {
+      "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1029511290/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 6階 ３ＬＤＫ",
+      "floor": 6,
+      "layout": "3LDK",
+      "price": 228000000,
+      "age_years": 7,
+      "area": 82.85
     },
     {
       "source": "at home",
@@ -147,15 +147,6 @@
     },
     {
       "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1019259964/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "パークタワー晴海 ４３０１ ３ＬＤＫ",
-      "layout": "3LDK",
-      "price": 248000000,
-      "age_years": 7,
-      "area": 95.43
-    },
-    {
-      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1150936913/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "パークタワー晴海 45階 ２ＬＤＫ",
       "floor": 45,
@@ -173,6 +164,15 @@
       "price": 150000000,
       "age_years": 7,
       "area": 69.25
+    },
+    {
+      "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1019259964/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 ４３０１ ３ＬＤＫ",
+      "layout": "3LDK",
+      "price": 248000000,
+      "age_years": 7,
+      "area": 95.43
     },
     {
       "source": "at home",
@@ -205,16 +205,6 @@
     },
     {
       "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1196337821/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "パークタワー晴海 12階 ２ＬＤＫ",
-      "floor": 12,
-      "layout": "2LDK",
-      "price": 109500000,
-      "age_years": 7,
-      "area": 63.1
-    },
-    {
-      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1017751687/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "パークタワー晴海 46階 ３ＬＤＫ",
       "floor": 46,
@@ -235,13 +225,13 @@
     },
     {
       "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1149138513/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "パークタワー晴海 46階 ２ＳＬＤＫ",
-      "floor": 46,
+      "url": "https://www.athome.co.jp/mansion/1196337821/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 12階 ２ＬＤＫ",
+      "floor": 12,
       "layout": "2LDK",
-      "price": 185400000,
+      "price": 109500000,
       "age_years": 7,
-      "area": 78.59
+      "area": 63.1
     },
     {
       "source": "at home",
@@ -255,6 +245,26 @@
     },
     {
       "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1149138513/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 46階 ２ＳＬＤＫ",
+      "floor": 46,
+      "layout": "2LDK",
+      "price": 185400000,
+      "age_years": 7,
+      "area": 78.59
+    },
+    {
+      "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1131139811/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 11階 ３ＬＤＫ",
+      "floor": 11,
+      "layout": "3LDK",
+      "price": 149900000,
+      "age_years": 7,
+      "area": 77.61
+    },
+    {
+      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1022753991/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "パークタワー晴海 4階 ２ＬＤＫ",
       "floor": 4,
@@ -262,16 +272,6 @@
       "price": 139800000,
       "age_years": 7,
       "area": 72.86
-    },
-    {
-      "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1149445513/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "パークタワー晴海 14階 ２ＬＤＫ",
-      "floor": 14,
-      "layout": "2LDK",
-      "price": 168000000,
-      "age_years": 7,
-      "area": 82.27
     },
     {
       "source": "at home",
@@ -295,6 +295,46 @@
     },
     {
       "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1149445513/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 14階 ２ＬＤＫ",
+      "floor": 14,
+      "layout": "2LDK",
+      "price": 168000000,
+      "age_years": 7,
+      "area": 82.27
+    },
+    {
+      "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1149303913/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 3階 ４ＬＤＫ",
+      "floor": 3,
+      "layout": "4LDK",
+      "price": 228000000,
+      "age_years": 7,
+      "area": 83.31
+    },
+    {
+      "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1163676731/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 39階 ３ＬＤＫ",
+      "floor": 39,
+      "layout": "3LDK",
+      "price": 142000000,
+      "age_years": 7,
+      "area": 68.42
+    },
+    {
+      "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1150937013/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 26階 ３ＳＬＤＫ",
+      "floor": 26,
+      "layout": "3LDK",
+      "price": 188800000,
+      "age_years": 7,
+      "area": 78.67
+    },
+    {
+      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1148398814/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "パークタワー晴海 43階 ３ＬＤＫ",
       "floor": 43,
@@ -315,26 +355,6 @@
     },
     {
       "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1150962713/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "パークタワー晴海 43階 ３ＬＤＫ",
-      "floor": 43,
-      "layout": "3LDK",
-      "price": 130000000,
-      "age_years": 7,
-      "area": 69.25
-    },
-    {
-      "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1114786906/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "パークタワー晴海 9階 ３ＬＤＫ",
-      "floor": 9,
-      "layout": "3LDK",
-      "price": 125000000,
-      "age_years": 7,
-      "area": 70.84
-    },
-    {
-      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1115880706/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "パークタワー晴海 17階 ３ＬＤＫ",
       "floor": 17,
@@ -352,6 +372,26 @@
       "price": 149800000,
       "age_years": 7,
       "area": 72.86
+    },
+    {
+      "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1150962713/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 43階 ３ＬＤＫ",
+      "floor": 43,
+      "layout": "3LDK",
+      "price": 130000000,
+      "age_years": 7,
+      "area": 69.25
+    },
+    {
+      "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1114786906/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 9階 ３ＬＤＫ",
+      "floor": 9,
+      "layout": "3LDK",
+      "price": 125000000,
+      "age_years": 7,
+      "area": 70.84
     },
     {
       "source": "at home",
@@ -405,6 +445,16 @@
     },
     {
       "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1022116491/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 5階 ３ＬＤＫ",
+      "floor": 5,
+      "layout": "3LDK",
+      "price": 108800000,
+      "age_years": 7,
+      "area": 72.94
+    },
+    {
+      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1149012013/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "パークタワー晴海 12階 ３ＬＤＫ",
       "floor": 12,
@@ -412,6 +462,25 @@
       "price": 149800000,
       "age_years": 7,
       "area": 70.09
+    },
+    {
+      "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/6993200229/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 1004 ３ＬＤＫ",
+      "layout": "3LDK",
+      "price": 155000000,
+      "age_years": 7,
+      "area": 78.59
+    },
+    {
+      "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1076578399/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 8階 ３ＬＤＫ",
+      "floor": 8,
+      "layout": "3LDK",
+      "price": 130000000,
+      "age_years": 7,
+      "area": 70.84
     },
     {
       "source": "at home",
@@ -435,16 +504,6 @@
     },
     {
       "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1022116491/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "パークタワー晴海 5階 ３ＬＤＫ",
-      "floor": 5,
-      "layout": "3LDK",
-      "price": 108800000,
-      "age_years": 7,
-      "area": 72.94
-    },
-    {
-      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1199933413/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "パークタワー晴海 15階 ３ＬＤＫ",
       "floor": 15,
@@ -452,16 +511,6 @@
       "price": 139000000,
       "age_years": 7,
       "area": 73.56
-    },
-    {
-      "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1149251713/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "パークタワー晴海 22階 ３ＬＤＫ",
-      "floor": 22,
-      "layout": "3LDK",
-      "price": 149900000,
-      "age_years": 7,
-      "area": 72.94
     },
     {
       "source": "at home",
@@ -485,6 +534,36 @@
     },
     {
       "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1149251713/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 22階 ３ＬＤＫ",
+      "floor": 22,
+      "layout": "3LDK",
+      "price": 149900000,
+      "age_years": 7,
+      "area": 72.94
+    },
+    {
+      "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1150891013/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 26階 ３ＬＤＫ",
+      "floor": 26,
+      "layout": "3LDK",
+      "price": 119800000,
+      "age_years": 7,
+      "area": 72.77
+    },
+    {
+      "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1175373203/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 11階 １ＬＤＫ",
+      "floor": 11,
+      "layout": "1LDK",
+      "price": 93000000,
+      "age_years": 7,
+      "area": 43.33
+    },
+    {
+      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1022540591/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "パークタワー晴海 27階 ３ＬＤＫ",
       "floor": 27,
@@ -505,16 +584,6 @@
     },
     {
       "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1108460914/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "パークタワー晴海 12階 ２ＬＤＫ",
-      "floor": 12,
-      "layout": "2LDK",
-      "price": 109500000,
-      "age_years": 7,
-      "area": 63.1
-    },
-    {
-      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1150963131/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "パークタワー晴海 43階 ３ＳＬＤＫ",
       "floor": 43,
@@ -522,6 +591,16 @@
       "price": 248000000,
       "age_years": 7,
       "area": 95.43
+    },
+    {
+      "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1108460914/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 12階 ２ＬＤＫ",
+      "floor": 12,
+      "layout": "2LDK",
+      "price": 109500000,
+      "age_years": 7,
+      "area": 63.1
     },
     {
       "source": "at home",
@@ -535,13 +614,13 @@
     },
     {
       "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1152555431/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "パークタワー晴海 14階 １ＬＤＫ",
+      "url": "https://www.athome.co.jp/mansion/1197300321/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 14階 ２ＬＤＫ",
       "floor": 14,
-      "layout": "1LDK",
-      "price": 84990000,
+      "layout": "2LDK",
+      "price": 110500000,
       "age_years": 7,
-      "area": 43.92
+      "area": 57.38
     },
     {
       "source": "at home",
@@ -555,13 +634,13 @@
     },
     {
       "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1021955091/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "パークタワー晴海 36階 ２ＬＤＫ",
-      "floor": 36,
-      "layout": "2LDK",
-      "price": 155000000,
+      "url": "https://www.athome.co.jp/mansion/1152555431/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 14階 １ＬＤＫ",
+      "floor": 14,
+      "layout": "1LDK",
+      "price": 84990000,
       "age_years": 7,
-      "area": 68.97
+      "area": 43.92
     },
     {
       "source": "at home",
@@ -572,6 +651,16 @@
       "price": 132000000,
       "age_years": 7,
       "area": 82.27
+    },
+    {
+      "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1021955091/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 36階 ２ＬＤＫ",
+      "floor": 36,
+      "layout": "2LDK",
+      "price": 155000000,
+      "age_years": 7,
+      "area": 68.97
     },
     {
       "source": "at home",
@@ -625,6 +714,16 @@
     },
     {
       "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1155433631/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 17階 ２ＬＤＫ",
+      "floor": 17,
+      "layout": "2LDK",
+      "price": 93500000,
+      "age_years": 7,
+      "area": 54.48
+    },
+    {
+      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/6990202797/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "パークタワー晴海 26階 ３ＬＤＫ",
       "floor": 26,
@@ -635,13 +734,13 @@
     },
     {
       "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1155433631/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "パークタワー晴海 17階 ２ＬＤＫ",
-      "floor": 17,
-      "layout": "2LDK",
-      "price": 93500000,
+      "url": "https://www.athome.co.jp/mansion/1196390021/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 11階 ３ＬＤＫ",
+      "floor": 11,
+      "layout": "3LDK",
+      "price": 149900000,
       "age_years": 7,
-      "area": 54.48
+      "area": 77.6
     },
     {
       "source": "at home",
@@ -655,13 +754,13 @@
     },
     {
       "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1196390021/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "パークタワー晴海 11階 ３ＬＤＫ",
-      "floor": 11,
+      "url": "https://www.athome.co.jp/mansion/1155085431/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 14階 ３ＬＤＫ",
+      "floor": 14,
       "layout": "3LDK",
-      "price": 149900000,
+      "price": 155980000,
       "age_years": 7,
-      "area": 77.6
+      "area": 70.84
     },
     {
       "source": "at home",
@@ -685,6 +784,16 @@
     },
     {
       "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1150773113/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 13階 ２ＬＤＫ",
+      "floor": 13,
+      "layout": "2LDK",
+      "price": 119000000,
+      "age_years": 7,
+      "area": 62.34
+    },
+    {
+      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1021396891/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "パークタワー晴海 12階 ２ＬＤＫ",
       "floor": 12,
@@ -705,13 +814,13 @@
     },
     {
       "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1150773113/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "パークタワー晴海 13階 ２ＬＤＫ",
-      "floor": 13,
-      "layout": "2LDK",
-      "price": 119000000,
+      "url": "https://www.athome.co.jp/mansion/1021848691/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 11階 ３ＬＤＫ",
+      "floor": 11,
+      "layout": "3LDK",
+      "price": 149900000,
       "age_years": 7,
-      "area": 62.34
+      "area": 77.61
     },
     {
       "source": "at home",
@@ -725,6 +834,16 @@
     },
     {
       "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/6993062307/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 8階 ３ＬＤＫ",
+      "floor": 8,
+      "layout": "3LDK",
+      "price": 99800000,
+      "age_years": 7,
+      "area": 67.82
+    },
+    {
+      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1033335887/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "パークタワー晴海 14階 ３ＬＤＫ",
       "floor": 14,
@@ -732,26 +851,6 @@
       "price": 155980000,
       "age_years": 7,
       "area": 70.84
-    },
-    {
-      "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1021848691/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "パークタワー晴海 11階 ３ＬＤＫ",
-      "floor": 11,
-      "layout": "3LDK",
-      "price": 149900000,
-      "age_years": 7,
-      "area": 77.61
-    },
-    {
-      "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1023241691/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "パークタワー晴海 29階 ２ＬＤＫ",
-      "floor": 29,
-      "layout": "2LDK",
-      "price": 263000000,
-      "age_years": 7,
-      "area": 82.85
     },
     {
       "source": "at home",
@@ -775,16 +874,6 @@
     },
     {
       "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1147483934/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "パークタワー晴海 40階 ３ＬＤＫ",
-      "floor": 40,
-      "layout": "3LDK",
-      "price": 238000000,
-      "age_years": 7,
-      "area": 86.33
-    },
-    {
-      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1151020128/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "パークタワー晴海 43階 ２ＬＤＫ",
       "floor": 43,
@@ -792,6 +881,16 @@
       "price": 139800000,
       "age_years": 7,
       "area": 62.23
+    },
+    {
+      "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1147483934/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 40階 ３ＬＤＫ",
+      "floor": 40,
+      "layout": "3LDK",
+      "price": 238000000,
+      "age_years": 7,
+      "area": 86.33
     },
     {
       "source": "at home",
@@ -805,6 +904,26 @@
     },
     {
       "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1192635719/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 22階 ３ＬＤＫ",
+      "floor": 22,
+      "layout": "3LDK",
+      "price": 144900000,
+      "age_years": 7,
+      "area": 72.94
+    },
+    {
+      "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1183459037/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 4階 ３ＳＬＤＫ",
+      "floor": 4,
+      "layout": "3LDK",
+      "price": 179900000,
+      "age_years": 7,
+      "area": 90.21
+    },
+    {
+      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1023174591/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "パークタワー晴海 3階 ３ＬＤＫ",
       "floor": 3,
@@ -812,6 +931,16 @@
       "price": 145000000,
       "age_years": 7,
       "area": 82.27
+    },
+    {
+      "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1153239031/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 43階 ３ＬＤＫ",
+      "floor": 43,
+      "layout": "3LDK",
+      "price": 130000000,
+      "age_years": 7,
+      "area": 69.25
     },
     {
       "source": "at home",
@@ -845,16 +974,6 @@
     },
     {
       "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1183900537/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "パークタワー晴海 26階 ３ＬＤＫ",
-      "floor": 26,
-      "layout": "3LDK",
-      "price": 129800000,
-      "age_years": 7,
-      "area": 70.84
-    },
-    {
-      "source": "at home",
       "url": "https://www.athome.co.jp/mansion/1199600313/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
       "title": "パークタワー晴海 22階 ３ＬＤＫ",
       "floor": 22,
@@ -862,6 +981,16 @@
       "price": 144900000,
       "age_years": 7,
       "area": 72.94
+    },
+    {
+      "source": "at home",
+      "url": "https://www.athome.co.jp/mansion/1183900537/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
+      "title": "パークタワー晴海 26階 ３ＬＤＫ",
+      "floor": 26,
+      "layout": "3LDK",
+      "price": 129800000,
+      "age_years": 7,
+      "area": 70.84
     },
     {
       "source": "at home",
@@ -874,15 +1003,6 @@
       "area": 57.38
     },
     {
-      "source": "at home",
-      "url": "https://www.athome.co.jp/mansion/1198752724/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple&isFreeword=1",
-      "title": "パークタワー晴海 ２２Ｆ ３ＬＤＫ",
-      "layout": "3LDK",
-      "price": 144900000,
-      "age_years": 7,
-      "area": 72.94
-    },
-    {
       "source": "SUUMO",
       "title": "前面棟なしのパノラマキャナルビュー。収納豊富な南向き2LDK",
       "price": 109500000,
@@ -893,7 +1013,7 @@
       "management_fee": 20510,
       "repair_reserve": 10730,
       "direction": "南",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "2LDK"
     },
     {
@@ -907,7 +1027,7 @@
       "management_fee": 20510,
       "repair_reserve": 10730,
       "direction": "南",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "2LDK"
     },
     {
@@ -949,7 +1069,7 @@
       "management_fee": 23680,
       "repair_reserve": 12390,
       "direction": "東",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "2LDK"
     },
     {
@@ -963,7 +1083,7 @@
       "management_fee": 25540,
       "repair_reserve": 13360,
       "direction": "南",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "2LDK"
     },
     {
@@ -1005,35 +1125,7 @@
       "management_fee": 23020,
       "repair_reserve": 12040,
       "direction": "南",
-      "posted_date": "2026年12月22日",
-      "layout": "2LDK"
-    },
-    {
-      "source": "SUUMO",
-      "title": "晴海２（月島駅） 9350万円",
-      "price": 93500000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22247164/",
-      "area": 54.48,
-      "floor": 17,
-      "age_years": 6,
-      "management_fee": 17710,
-      "repair_reserve": 9260,
-      "direction": "北",
-      "posted_date": "2026年12月22日",
-      "layout": "2LDK"
-    },
-    {
-      "source": "SUUMO",
-      "title": "晴海２（月島駅） 9350万円",
-      "price": 93500000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22229679/",
-      "area": 54.48,
-      "floor": 17,
-      "age_years": 6,
-      "management_fee": 17710,
-      "repair_reserve": 9260,
-      "direction": "北",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "2LDK"
     },
     {
@@ -1052,6 +1144,34 @@
     },
     {
       "source": "SUUMO",
+      "title": "晴海２（月島駅） 9350万円",
+      "price": 93500000,
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22247164/",
+      "area": 54.48,
+      "floor": 17,
+      "age_years": 6,
+      "management_fee": 17710,
+      "repair_reserve": 9260,
+      "direction": "北",
+      "posted_date": "2026年12月23日",
+      "layout": "2LDK"
+    },
+    {
+      "source": "SUUMO",
+      "title": "晴海２（月島駅） 9350万円",
+      "price": 93500000,
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22229679/",
+      "area": 54.48,
+      "floor": 17,
+      "age_years": 6,
+      "management_fee": 17710,
+      "repair_reserve": 9260,
+      "direction": "北",
+      "posted_date": "2026年12月23日",
+      "layout": "2LDK"
+    },
+    {
+      "source": "SUUMO",
       "title": "晴海２（月島駅） 9880万円",
       "price": 98800000,
       "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_21980272/",
@@ -1061,7 +1181,7 @@
       "management_fee": 18650,
       "repair_reserve": 9750,
       "direction": "西",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "2LDK"
     },
     {
@@ -1075,21 +1195,7 @@
       "management_fee": 23290,
       "repair_reserve": 12180,
       "direction": "北",
-      "posted_date": "2026年12月22日",
-      "layout": "2LDK"
-    },
-    {
-      "source": "SUUMO",
-      "title": "晴海２（月島駅） 1億950万円",
-      "price": 109500000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_21901048/",
-      "area": 63.1,
-      "floor": 12,
-      "age_years": 6,
-      "management_fee": 20510,
-      "repair_reserve": 10730,
-      "direction": "南",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "2LDK"
     },
     {
@@ -1103,7 +1209,21 @@
       "management_fee": 20510,
       "repair_reserve": 10730,
       "direction": "南",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
+      "layout": "2LDK"
+    },
+    {
+      "source": "SUUMO",
+      "title": "晴海２（月島駅） 1億950万円",
+      "price": 109500000,
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_21901048/",
+      "area": 63.1,
+      "floor": 12,
+      "age_years": 6,
+      "management_fee": 20510,
+      "repair_reserve": 10730,
+      "direction": "南",
+      "posted_date": "2026年12月23日",
       "layout": "2LDK"
     },
     {
@@ -1131,7 +1251,7 @@
       "management_fee": 18650,
       "repair_reserve": 9750,
       "direction": "西",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "2LDK"
     },
     {
@@ -1145,7 +1265,7 @@
       "management_fee": 23680,
       "repair_reserve": 12390,
       "direction": "東",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "2LDK"
     },
     {
@@ -1173,7 +1293,7 @@
       "management_fee": 20510,
       "repair_reserve": 7570,
       "direction": "南",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "2LDK"
     },
     {
@@ -1187,7 +1307,7 @@
       "management_fee": 22420,
       "repair_reserve": 11720,
       "direction": "東",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "2LDK"
     },
     {
@@ -1201,21 +1321,7 @@
       "management_fee": 13880,
       "repair_reserve": 26530,
       "direction": "東",
-      "posted_date": "2026年12月22日",
-      "layout": "2LDK"
-    },
-    {
-      "source": "SUUMO",
-      "title": "晴海２（豊洲駅） 1億6800万円",
-      "price": 168000000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_21134702/",
-      "area": 69.25,
-      "floor": 46,
-      "age_years": 6,
-      "management_fee": 22510,
-      "repair_reserve": 11770,
-      "direction": "北",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "2LDK"
     },
     {
@@ -1229,7 +1335,21 @@
       "management_fee": 26740,
       "repair_reserve": 13990,
       "direction": "北",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
+      "layout": "2LDK"
+    },
+    {
+      "source": "SUUMO",
+      "title": "晴海２（豊洲駅） 1億6800万円",
+      "price": 168000000,
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_21134702/",
+      "area": 69.25,
+      "floor": 46,
+      "age_years": 6,
+      "management_fee": 22510,
+      "repair_reserve": 11770,
+      "direction": "北",
+      "posted_date": "2026年12月23日",
       "layout": "2LDK"
     },
     {
@@ -1257,7 +1377,7 @@
       "management_fee": 26710,
       "repair_reserve": 14080,
       "direction": "南",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "2LDK"
     },
     {
@@ -1271,7 +1391,7 @@
       "management_fee": 32920,
       "repair_reserve": 17220,
       "direction": "北",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "2LDK"
     },
     {
@@ -1428,7 +1548,7 @@
       "management_fee": 23650,
       "repair_reserve": 12370,
       "direction": "西",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "3LDK"
     },
     {
@@ -1442,7 +1562,7 @@
       "management_fee": 23020,
       "repair_reserve": 12040,
       "direction": "南",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "3LDK"
     },
     {
@@ -1456,7 +1576,7 @@
       "management_fee": 25540,
       "repair_reserve": 13360,
       "direction": "南",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "3LDK"
     },
     {
@@ -1498,7 +1618,7 @@
       "management_fee": 25370,
       "repair_reserve": 13370,
       "direction": "南",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "3LDK"
     },
     {
@@ -1512,7 +1632,7 @@
       "management_fee": 34470,
       "repair_reserve": 18030,
       "direction": "南",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "3LDK"
     },
     {
@@ -1540,7 +1660,7 @@
       "management_fee": 29320,
       "repair_reserve": 15340,
       "direction": "北",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "3LDK"
     },
     {
@@ -1554,7 +1674,7 @@
       "management_fee": 25570,
       "repair_reserve": 9440,
       "direction": "南",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "3LDK"
     },
     {
@@ -1582,7 +1702,7 @@
       "management_fee": 23710,
       "repair_reserve": 12400,
       "direction": "東",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "3LDK"
     },
     {
@@ -1596,7 +1716,7 @@
       "management_fee": 23290,
       "repair_reserve": 12180,
       "direction": "北",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "3LDK"
     },
     {
@@ -1624,7 +1744,7 @@
       "management_fee": 23020,
       "repair_reserve": 12040,
       "direction": "南",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "3LDK"
     },
     {
@@ -1638,7 +1758,7 @@
       "management_fee": 22910,
       "repair_reserve": 11990,
       "direction": "西",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "3LDK"
     },
     {
@@ -1657,20 +1777,6 @@
     },
     {
       "source": "SUUMO",
-      "title": "晴海２（月島駅） 1億3000万円",
-      "price": 130000000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22210059/",
-      "area": 69.25,
-      "floor": 43,
-      "age_years": 6,
-      "management_fee": 22510,
-      "repair_reserve": 11770,
-      "direction": "北",
-      "posted_date": "2026年12月22日",
-      "layout": "3LDK"
-    },
-    {
-      "source": "SUUMO",
       "title": "【当社限定】諸費用大幅削減フェア中！詳細は【物件概要】の【諸費用欄】必見！",
       "price": 130000000,
       "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_21990026/",
@@ -1680,7 +1786,35 @@
       "management_fee": 22510,
       "repair_reserve": 11770,
       "direction": "北",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
+      "layout": "3LDK"
+    },
+    {
+      "source": "SUUMO",
+      "title": "晴海２（月島駅） 1億3000万円",
+      "price": 130000000,
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22210059/",
+      "area": 69.25,
+      "floor": 43,
+      "age_years": 6,
+      "management_fee": 22510,
+      "repair_reserve": 11770,
+      "direction": "北",
+      "posted_date": "2026年12月23日",
+      "layout": "3LDK"
+    },
+    {
+      "source": "SUUMO",
+      "title": "晴海２（月島駅） 1億3000万円",
+      "price": 130000000,
+      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22061493/",
+      "area": 69.25,
+      "floor": 43,
+      "age_years": 6,
+      "management_fee": 22510,
+      "repair_reserve": 11770,
+      "direction": "北",
+      "posted_date": "2026年12月23日",
       "layout": "3LDK"
     },
     {
@@ -1699,20 +1833,6 @@
     },
     {
       "source": "SUUMO",
-      "title": "晴海２（月島駅） 1億3000万円",
-      "price": 130000000,
-      "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22061493/",
-      "area": 69.25,
-      "floor": 43,
-      "age_years": 6,
-      "management_fee": 22510,
-      "repair_reserve": 11770,
-      "direction": "北",
-      "posted_date": "2026年12月22日",
-      "layout": "3LDK"
-    },
-    {
-      "source": "SUUMO",
       "title": "晴海２（月島駅） 1億3200万円",
       "price": 132000000,
       "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22039347/",
@@ -1722,7 +1842,7 @@
       "management_fee": 26740,
       "repair_reserve": 13990,
       "direction": "北",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "3LDK"
     },
     {
@@ -1736,7 +1856,7 @@
       "management_fee": 26740,
       "repair_reserve": 13990,
       "direction": "北",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "3LDK"
     },
     {
@@ -1750,7 +1870,7 @@
       "management_fee": 22240,
       "repair_reserve": 11630,
       "direction": "北",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "3LDK"
     },
     {
@@ -1764,7 +1884,7 @@
       "management_fee": 22420,
       "repair_reserve": 11720,
       "direction": "東",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "3LDK"
     },
     {
@@ -1778,7 +1898,7 @@
       "management_fee": 23020,
       "repair_reserve": 12040,
       "direction": "南",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "3LDK"
     },
     {
@@ -1792,7 +1912,7 @@
       "management_fee": 22240,
       "repair_reserve": 11630,
       "direction": "北",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "3LDK"
     },
     {
@@ -1806,7 +1926,7 @@
       "management_fee": 26740,
       "repair_reserve": 13990,
       "direction": "北",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "3LDK"
     },
     {
@@ -1820,7 +1940,7 @@
       "management_fee": 26740,
       "repair_reserve": 9870,
       "direction": "北",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "3LDK"
     },
     {
@@ -1834,7 +1954,7 @@
       "management_fee": 26740,
       "repair_reserve": 13990,
       "direction": "北",
-      "posted_date": "2026年12月22日",
+      "posted_date": "2026年12月23日",
       "layout": "3LDK"
     },
     {
